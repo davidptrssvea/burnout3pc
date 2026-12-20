@@ -6,6 +6,10 @@ Requires your own **NTSC-U SLUS-21050** Burnout 3: Takedown disc image. Game ima
 
 Current `main` and release `v0.2.0-xbox.3` keep the objectionable pause preview muted. David also reproduced that sound in PCSX2. Experimental edition 2 re-enables it and is not recommended.
 
+## Support the project
+
+Enjoying this Xbox controller edition of Burnout 3? If you'd like to help me keep testing controller and compatibility fixes for this fork, you can [buy me a coffee on Ko-fi](https://ko-fi.com/sveakungen). Contributions are optional. Thanks for playing and sharing your feedback!
+
 ## Changes
 
 - Xbox One USB button remapping, alternative bindings (`a+rt` means either button), vibration strength and trigger threshold.
