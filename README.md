@@ -6,6 +6,12 @@ Requires your own **NTSC-U SLUS-21050** Burnout 3: Takedown disc image. Game ima
 
 Current `main` and release `v0.2.0-xbox.3` keep the objectionable pause preview muted. David also reproduced that sound in PCSX2. Experimental edition 2 re-enables it and is not recommended.
 
+## Verifying Windows downloads
+
+Microsoft Defender SmartScreen may warn about a new or unsigned build. Download from [this project's Releases](https://github.com/davidptrssvea/burnout3pc/releases). In PowerShell, run `Get-FileHash .\YOUR-FILE -Algorithm SHA256` with the actual filename and compare it with the matching SHA-256 entry. If it differs, do not run the file.
+
+For files with a GitHub build attestation, use `gh attestation verify .\YOUR-FILE -R davidptrssvea/burnout3pc` and check the reported workflow and revision. Older releases may have checksums only. Neither check is a Windows publisher signature or a guarantee of safety.
+
 ## Support the project
 
 Enjoying this Xbox controller edition of Burnout 3? If you'd like to help me keep testing controller and compatibility fixes for this fork, you can [buy me a coffee on Ko-fi](https://ko-fi.com/sveakungen). Contributions are optional. Thanks for playing and sharing your feedback!
